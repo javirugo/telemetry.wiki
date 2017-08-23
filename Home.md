@@ -19,11 +19,11 @@ The most important sensor for me to start with is the GPS, as I first can use it
 The most difficult part but also one of the most interesting parts for me is the input from the motorbike's ECU. I want to read the RPMs, speed, throttle position and current gear from the motorbike to, together with the GPS coords, know how fast I'm going on each point of the track, how I reduce gears, how I accelerate and so on...
 
 For this I had to do use an SI9243AEY chip to be able to talk to the KDS (Kawasaki Diagnostics System) via serial.
-Here are a couple pictures of the 9243 chip wired to an Arduino Nano (with also an RTC device attached):
+Here are a couple pictures of the 9243 chip wired to an Arduino Pro Mini (with also an RTC device attached):
 ![](https://github.com/javirugo/telemetry/raw/master/DOC/KDS/IMG-0406.JPG)
 ![](https://github.com/javirugo/telemetry/raw/master/DOC/KDS/IMG-0399.JPG)
 
-Here's a diagram on how it is wired:
+Here's a diagram on how it is wired (to an Arduino Uno that I never used, I preferred to use a Pro Mini cause of its tiny size with very similar specs):
 ![](https://github.com/javirugo/telemetry/raw/master/DOC/KDS/Circuit_schem.png)
 
 And here's the arduino class I did to read from the device: [https://github.com/javirugo/telemetry/tree/master/arduino/lib/KDSPort](https://github.com/javirugo/telemetry/tree/master/arduino/lib/KDSPort)
