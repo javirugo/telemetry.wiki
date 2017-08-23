@@ -8,6 +8,7 @@ Here's a video of the first test in the Almeria track, it didn't go very well :-
 
 [https://www.youtube.com/watch?v=QEx7VCoorKY](https://www.youtube.com/watch?v=QEx7VCoorKY)
 
+(see also the video description, it includes an explanation on how this test went)
 
 ## GPS
 
