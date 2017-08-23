@@ -4,11 +4,15 @@ This is a small personal project for adding sensors to my racing motorbike (a Ka
 
 For this I'm starting with a Raspberry Pi 3 for data logging (using a php or python app) and one or two arduinos to read from sensors and from the bike ECU and send the information to the Pi.
 
-Here's a video of the first test in the Almeria track, it didn't go very well :-D as the bike ECU stopped the KDS port in a few minutes... but as I only can test the whole system in tracks, and this was the very first test, I'm kind of happy that almost all of it worked!
+Here's a video of the first test in the Almeria track, it didn't go very well :-D as the bike ECU stopped the KDS port in a few minutes... but as I only can test the whole system in racing tracks (I can't use this bike in the street), and this was the very first test, I was kind of happy that some of the parts worked!
 
 [https://www.youtube.com/watch?v=QEx7VCoorKY](https://www.youtube.com/watch?v=QEx7VCoorKY)
-
 (see also the video description, it includes an explanation on how this test went)
+
+In the second test, I improved the video, audio and gps precision, but I only used gps, laptimer, camera and microphone (no ECU datalogging and no sensors) until I fix some things... Here's a video:
+[https://www.youtube.com/watch?v=HatByV_h9M8](https://www.youtube.com/watch?v=HatByV_h9M8)
+
+More tests to come with several improvements!
 
 ## GPS
 
