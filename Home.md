@@ -46,4 +46,4 @@ For this I created a small pyqt app that controls all the threads for metrics ga
 
 Here's a small video of how the GUI app looks like, showing the main screen with "Last lap time" and "Fastest lap time", and a second screen to display in real time the metrics from the GPS, from the accelerometer + gyroscope and from the bike ECU (sorry for the bad quality): https://drive.google.com/open?id=0B9UoFXZkJk_ld01XM0g0VEtZbmc
 
-(this was the first video I recorded usign a mobile phone, when I tried to turn on the bike everything failed, as the bike's battery was out of power... I'll try to record a new one with better quality and everything working as soon as I have time to re-attach all devices again to the bike)
+(this was the first video I recorded of the working system before the first real test on the Almeria track, but when I tried to turn on the bike this day, the bike's battery was out of power and everything failed... I'll try to record a new one with better quality and everything working well, as soon as I have time to re-attach again all devices to the bike)
