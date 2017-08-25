@@ -32,7 +32,7 @@ Here's a diagram on how it is wired (to an Arduino Uno that I never used, I pref
 
 And here's the arduino class I did to read from the device: [https://github.com/javirugo/telemetry/tree/master/arduino/lib/KDSPort](https://github.com/javirugo/telemetry/tree/master/arduino/lib/KDSPort)
 
-It's important to say that after a long investigation on how to talk to the bike's ECU, this is the forum thread that I was lucky to find, from where I got the SI9243AEY idea, some sample diagrams, and from when I copied most of the arduino code: http://ecuhacking.activeboard.com/t56234221/kds-protocol/ . I tried to sign in to share my stuff and to thank the guys for sharing their findings, but it seems that the forum is abandoned or kind of private, your sign-in request has to be approved by admins and I never got any response :-( Anyway, thanks a lot [ECUHacking](http://ecuhacking.activeboard.com/)!
+It's important to say that after a long investigation on how to talk to the bike's ECU, this is the forum thread that I was lucky to find, from where I got the SI9243AEY idea, some sample diagrams, detailed info about the KDS protocol messages, and from when I copied some of the arduino code: http://ecuhacking.activeboard.com/t56234221/kds-protocol/ . I tried to sign in to share my stuff and to thank the guys for sharing their findings, but it seems that the forum is abandoned or kind of private, your sign-in request has to be approved by admins and I never got any response :-( Anyway, thanks a lot [ECUHacking](http://ecuhacking.activeboard.com/)!
 
 ## Accelerometer / Gyroscope
 
